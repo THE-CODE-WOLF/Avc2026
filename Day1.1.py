@@ -9,7 +9,7 @@ ids = {}
 
 for line in lines:
     print(line)
-    if re.match("\d+", str(line)):
+    if re.match(r"\d+", str(line)):
         if not ids.__contains__(str(line)):
             ids.update({str(line):1})
         else:
